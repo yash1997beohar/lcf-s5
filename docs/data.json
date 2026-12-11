@@ -2,8 +2,8 @@
  "meta": {
   "league_name": "Laxmi Chit Fund - Season 5",
   "league_id": 1035071,
-  "generated_utc": "2026-12-11 01:10 UTC",
-  "generated_iso": "2026-12-11T01:10:05.654929Z",
+  "generated_utc": "2026-12-11 14:03 UTC",
+  "generated_iso": "2026-12-11T14:03:56.079247Z",
   "started": true,
   "current_gw": 14,
   "finished": [
@@ -7044,6 +7044,650 @@
     "reseeded": false,
     "champion": "Sid Shaurya"
    }
+  },
+  {
+   "name": "MT3 (GW15-GW20)",
+   "group_gws": [
+    15,
+    16,
+    17
+   ],
+   "ko_gws": [
+    18,
+    19,
+    20
+   ],
+   "groups": {
+    "A": [
+     [
+      "Anish Joshi",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Abhinav Premsekhar",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Rajit Das",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Arshaq Razack",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ]
+    ],
+    "B": [
+     [
+      "Ashwin Jose",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Satweek Nayak",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Aquib Razack",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Rohan Agrawal",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ]
+    ],
+    "C": [
+     [
+      "Deepankar Sachdeva",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Sid Shaurya",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Abhiraj Singh",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Parakh Tripathy",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ]
+    ],
+    "D": [
+     [
+      "Yash Beohar",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Abhay Rawat",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Karan Chopra",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Aditya Vaidya",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ]
+    ],
+    "E": [
+     [
+      "Danish Javed",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Ajith Thomas Kuthukatt George",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "prateek gupta",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Shivanshu Madan",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ]
+    ],
+    "F": [
+     [
+      "Pranshul Jain",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Aparnesh Mishra",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Aayush Khanna",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ],
+     [
+      "Varun Khurana",
+      {
+       "P": 0,
+       "W": 0,
+       "D": 0,
+       "L": 0,
+       "pts": 0,
+       "fpl": 0,
+       "hi": 0
+      }
+     ]
+    ]
+   },
+   "fixtures": [
+    {
+     "gw": 15,
+     "group": "A",
+     "a": "Anish Joshi",
+     "b": "Abhinav Premsekhar",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "A",
+     "a": "Rajit Das",
+     "b": "Arshaq Razack",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "B",
+     "a": "Ashwin Jose",
+     "b": "Satweek Nayak",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "B",
+     "a": "Aquib Razack",
+     "b": "Rohan Agrawal",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "C",
+     "a": "Deepankar Sachdeva",
+     "b": "Sid Shaurya",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "C",
+     "a": "Abhiraj Singh",
+     "b": "Parakh Tripathy",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "D",
+     "a": "Yash Beohar",
+     "b": "Abhay Rawat",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "D",
+     "a": "Karan Chopra",
+     "b": "Aditya Vaidya",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "E",
+     "a": "Danish Javed",
+     "b": "Ajith Thomas Kuthukatt George",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "E",
+     "a": "prateek gupta",
+     "b": "Shivanshu Madan",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "F",
+     "a": "Pranshul Jain",
+     "b": "Aparnesh Mishra",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 15,
+     "group": "F",
+     "a": "Aayush Khanna",
+     "b": "Varun Khurana",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "A",
+     "a": "Anish Joshi",
+     "b": "Rajit Das",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "A",
+     "a": "Abhinav Premsekhar",
+     "b": "Arshaq Razack",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "B",
+     "a": "Ashwin Jose",
+     "b": "Aquib Razack",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "B",
+     "a": "Satweek Nayak",
+     "b": "Rohan Agrawal",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "C",
+     "a": "Deepankar Sachdeva",
+     "b": "Abhiraj Singh",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "C",
+     "a": "Sid Shaurya",
+     "b": "Parakh Tripathy",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "D",
+     "a": "Yash Beohar",
+     "b": "Karan Chopra",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "D",
+     "a": "Abhay Rawat",
+     "b": "Aditya Vaidya",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "E",
+     "a": "Danish Javed",
+     "b": "prateek gupta",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "E",
+     "a": "Ajith Thomas Kuthukatt George",
+     "b": "Shivanshu Madan",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "F",
+     "a": "Pranshul Jain",
+     "b": "Aayush Khanna",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 16,
+     "group": "F",
+     "a": "Aparnesh Mishra",
+     "b": "Varun Khurana",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "A",
+     "a": "Anish Joshi",
+     "b": "Arshaq Razack",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "A",
+     "a": "Abhinav Premsekhar",
+     "b": "Rajit Das",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "B",
+     "a": "Ashwin Jose",
+     "b": "Rohan Agrawal",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "B",
+     "a": "Satweek Nayak",
+     "b": "Aquib Razack",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "C",
+     "a": "Deepankar Sachdeva",
+     "b": "Parakh Tripathy",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "C",
+     "a": "Sid Shaurya",
+     "b": "Abhiraj Singh",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "D",
+     "a": "Yash Beohar",
+     "b": "Aditya Vaidya",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "D",
+     "a": "Abhay Rawat",
+     "b": "Karan Chopra",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "E",
+     "a": "Danish Javed",
+     "b": "Shivanshu Madan",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "E",
+     "a": "Ajith Thomas Kuthukatt George",
+     "b": "prateek gupta",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "F",
+     "a": "Pranshul Jain",
+     "b": "Varun Khurana",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    },
+    {
+     "gw": 17,
+     "group": "F",
+     "a": "Aparnesh Mishra",
+     "b": "Aayush Khanna",
+     "sa": null,
+     "sb": null,
+     "winner": null
+    }
+   ],
+   "has_draw": true,
+   "played": [],
+   "knockout": null
   }
  ]
 }
