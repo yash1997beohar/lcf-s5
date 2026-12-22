@@ -2,8 +2,8 @@
  "meta": {
   "league_name": "Laxmi Chit Fund - Season 5",
   "league_id": 1035071,
-  "generated_utc": "2026-12-21 22:51 UTC",
-  "generated_iso": "2026-12-21T22:51:05.988267Z",
+  "generated_utc": "2026-12-22 05:45 UTC",
+  "generated_iso": "2026-12-22T05:45:06.038049Z",
   "started": true,
   "current_gw": 16,
   "finished": [
@@ -2032,7 +2032,7 @@
    "value": 103.8,
    "value_delta": 3.8,
    "bank": 0.9,
-   "grank": 22284,
+   "grank": 20759,
    "best_jump": 3046343,
    "best_jump_gw": 2,
    "chips": [
@@ -2091,7 +2091,7 @@
    "value": 102.9,
    "value_delta": 2.9,
    "bank": 2.5,
-   "grank": 60904,
+   "grank": 60893,
    "best_jump": 1461471,
    "best_jump_gw": 2,
    "chips": [
@@ -2120,7 +2120,7 @@
    "value": 105.5,
    "value_delta": 5.5,
    "bank": 2.4,
-   "grank": 126967,
+   "grank": 122515,
    "best_jump": 2489160,
    "best_jump_gw": 4,
    "chips": [
@@ -2150,7 +2150,7 @@
    "value": 105.7,
    "value_delta": 5.7,
    "bank": 1.3,
-   "grank": 204797,
+   "grank": 222845,
    "best_jump": 2735246,
    "best_jump_gw": 2,
    "chips": [
@@ -2180,7 +2180,7 @@
    "value": 102.9,
    "value_delta": 2.9,
    "bank": 3.4,
-   "grank": 358574,
+   "grank": 376398,
    "best_jump": 4399137,
    "best_jump_gw": 2,
    "chips": [
@@ -2210,7 +2210,7 @@
    "value": 105.5,
    "value_delta": 5.5,
    "bank": 2.6,
-   "grank": 468446,
+   "grank": 477296,
    "best_jump": 841649,
    "best_jump_gw": 7,
    "chips": [
@@ -2239,7 +2239,7 @@
    "value": 104.6,
    "value_delta": 4.6,
    "bank": 3.0,
-   "grank": 452974,
+   "grank": 489151,
    "best_jump": 1948104,
    "best_jump_gw": 2,
    "chips": [
@@ -2268,7 +2268,7 @@
    "value": 104.0,
    "value_delta": 4.0,
    "bank": 1.1,
-   "grank": 558005,
+   "grank": 584446,
    "best_jump": 3039834,
    "best_jump_gw": 2,
    "chips": [
@@ -2297,7 +2297,7 @@
    "value": 104.0,
    "value_delta": 4.0,
    "bank": 0.2,
-   "grank": 538778,
+   "grank": 595903,
    "best_jump": 566988,
    "best_jump_gw": 10,
    "chips": [
@@ -2326,7 +2326,7 @@
    "value": 105.2,
    "value_delta": 5.2,
    "bank": 4.4,
-   "grank": 611521,
+   "grank": 623901,
    "best_jump": 1229264,
    "best_jump_gw": 4,
    "chips": [
@@ -2355,7 +2355,7 @@
    "value": 103.6,
    "value_delta": 3.6,
    "bank": 2.6,
-   "grank": 727110,
+   "grank": 760606,
    "best_jump": 617418,
    "best_jump_gw": 2,
    "chips": [
@@ -2384,7 +2384,7 @@
    "value": 103.9,
    "value_delta": 3.9,
    "bank": 3.6,
-   "grank": 759181,
+   "grank": 775068,
    "best_jump": 5881370,
    "best_jump_gw": 2,
    "chips": [
@@ -2413,7 +2413,7 @@
    "value": 102.5,
    "value_delta": 2.5,
    "bank": 0.4,
-   "grank": 813146,
+   "grank": 830490,
    "best_jump": 1034411,
    "best_jump_gw": 2,
    "chips": [
@@ -2443,7 +2443,7 @@
    "value": 103.9,
    "value_delta": 3.9,
    "bank": 3.8,
-   "grank": 913263,
+   "grank": 953927,
    "best_jump": 476146,
    "best_jump_gw": 13,
    "chips": [
@@ -2473,7 +2473,7 @@
    "value": 104.7,
    "value_delta": 4.7,
    "bank": 3.5,
-   "grank": 1088590,
+   "grank": 1065504,
    "best_jump": 3395267,
    "best_jump_gw": 3,
    "chips": [
@@ -2503,7 +2503,7 @@
    "value": 104.0,
    "value_delta": 4.0,
    "bank": 1.7,
-   "grank": 1001620,
+   "grank": 1068499,
    "best_jump": 5250200,
    "best_jump_gw": 2,
    "chips": [
@@ -2533,7 +2533,7 @@
    "value": 103.5,
    "value_delta": 3.5,
    "bank": 1.1,
-   "grank": 1330235,
+   "grank": 1358327,
    "best_jump": 3963132,
    "best_jump_gw": 2,
    "chips": [
@@ -2562,7 +2562,7 @@
    "value": 102.4,
    "value_delta": 2.4,
    "bank": 0.1,
-   "grank": 1416055,
+   "grank": 1418053,
    "best_jump": 1595922,
    "best_jump_gw": 2,
    "chips": [
@@ -2592,7 +2592,7 @@
    "value": 104.1,
    "value_delta": 4.1,
    "bank": 0.5,
-   "grank": 1367889,
+   "grank": 1423354,
    "best_jump": 1196618,
    "best_jump_gw": 6,
    "chips": [
@@ -2620,7 +2620,7 @@
    "value": 103.1,
    "value_delta": 3.1,
    "bank": 4.4,
-   "grank": 1516997,
+   "grank": 1464178,
    "best_jump": 304879,
    "best_jump_gw": 15,
    "chips": [
@@ -2648,7 +2648,7 @@
    "value": 102.1,
    "value_delta": 2.1,
    "bank": 0.5,
-   "grank": 1864575,
+   "grank": 1869109,
    "best_jump": 3048395,
    "best_jump_gw": 2,
    "chips": [
@@ -2677,7 +2677,7 @@
    "value": 101.9,
    "value_delta": 1.9,
    "bank": 0.4,
-   "grank": 2599346,
+   "grank": 2296160,
    "best_jump": 1466987,
    "best_jump_gw": 9,
    "chips": [
@@ -2706,7 +2706,7 @@
    "value": 103.0,
    "value_delta": 3.0,
    "bank": 0.1,
-   "grank": 2928751,
+   "grank": 2336904,
    "best_jump": 4185865,
    "best_jump_gw": 2,
    "chips": [
@@ -2736,7 +2736,7 @@
    "value": 101.6,
    "value_delta": 1.6,
    "bank": 0.1,
-   "grank": 2606537,
+   "grank": 2577986,
    "best_jump": 1066412,
    "best_jump_gw": 2,
    "chips": [
@@ -2765,7 +2765,7 @@
    "value": 104.1,
    "value_delta": 4.1,
    "bank": 0.0,
-   "grank": 3527550,
+   "grank": 3458690,
    "best_jump": 1498175,
    "best_jump_gw": 9,
    "chips": [
@@ -2794,7 +2794,7 @@
    "value": 101.3,
    "value_delta": 1.3,
    "bank": 0.8,
-   "grank": 3662773,
+   "grank": 3555692,
    "best_jump": 3009015,
    "best_jump_gw": 2,
    "chips": [
@@ -2823,7 +2823,7 @@
    "value": 103.3,
    "value_delta": 3.3,
    "bank": 1.2,
-   "grank": 3706536,
+   "grank": 3787999,
    "best_jump": 878473,
    "best_jump_gw": 2,
    "chips": [
@@ -2851,7 +2851,7 @@
    "value": 102.6,
    "value_delta": 2.6,
    "bank": 0.1,
-   "grank": 4100663,
+   "grank": 4142782,
    "best_jump": 912089,
    "best_jump_gw": 6,
    "chips": [
@@ -2880,7 +2880,7 @@
    "value": 103.4,
    "value_delta": 3.4,
    "bank": 1.0,
-   "grank": 5330727,
+   "grank": 5436739,
    "best_jump": 1952243,
    "best_jump_gw": 4,
    "chips": [
@@ -2908,7 +2908,7 @@
    "value": 97.7,
    "value_delta": -2.3,
    "bank": 2.2,
-   "grank": 9562002,
+   "grank": 9565282,
    "best_jump": 965531,
    "best_jump_gw": 11,
    "chips": []
