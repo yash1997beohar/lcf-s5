@@ -2,8 +2,8 @@
  "meta": {
   "league_name": "Laxmi Chit Fund - Season 5",
   "league_id": 1035071,
-  "generated_utc": "2026-12-27 12:44 UTC",
-  "generated_iso": "2026-12-27T12:44:38.532013Z",
+  "generated_utc": "2026-12-27 18:43 UTC",
+  "generated_iso": "2026-12-27T18:43:12.431559Z",
   "started": true,
   "current_gw": 17,
   "finished": [
@@ -35,8 +35,8 @@
    "manager": "Sid Shaurya",
    "team_name": "Old Reijnders Nagar",
    "entry": 5340498,
-   "gw_points": 63,
-   "total": 1144,
+   "gw_points": 74,
+   "total": 1155,
    "hits": 4
   },
   {
@@ -45,8 +45,8 @@
    "manager": "Abhay Rawat",
    "team_name": "115 FC",
    "entry": 3942416,
-   "gw_points": 51,
-   "total": 1131,
+   "gw_points": 68,
+   "total": 1148,
    "hits": 12
   },
   {
@@ -55,8 +55,8 @@
    "manager": "Ajith Thomas Kuthukatt George",
    "team_name": "Onside Offside",
    "entry": 5419891,
-   "gw_points": 42,
-   "total": 1103,
+   "gw_points": 64,
+   "total": 1125,
    "hits": 0
   },
   {
@@ -65,8 +65,8 @@
    "manager": "Ashwin Jose",
    "team_name": "Pole Calmer \ufffd",
    "entry": 5008941,
-   "gw_points": 50,
-   "total": 1096,
+   "gw_points": 61,
+   "total": 1107,
    "hits": 0
   },
   {
@@ -75,8 +75,8 @@
    "manager": "Parakh Tripathy",
    "team_name": "Malisahi Randuas",
    "entry": 4795345,
-   "gw_points": 68,
-   "total": 1086,
+   "gw_points": 70,
+   "total": 1088,
    "hits": 4
   },
   {
@@ -85,23 +85,53 @@
    "manager": "Satweek Nayak",
    "team_name": "Xa bing chilling",
    "entry": 46711,
-   "gw_points": 43,
-   "total": 1074,
+   "gw_points": 49,
+   "total": 1080,
    "hits": 4
   },
   {
    "rank": 7,
-   "arrow": "\u25b2",
-   "manager": "Arshaq Razack",
-   "team_name": "ShakeNBake",
-   "entry": 1086057,
-   "gw_points": 61,
-   "total": 1062,
+   "arrow": "\u2022",
+   "manager": "Aparnesh Mishra",
+   "team_name": "Mishra's 13",
+   "entry": 3181909,
+   "gw_points": 65,
+   "total": 1072,
    "hits": 0
   },
   {
    "rank": 8,
-   "arrow": "\u2022",
+   "arrow": "\u25b2",
+   "manager": "Abhiraj Singh",
+   "team_name": "KingOfKings Fc",
+   "entry": 427154,
+   "gw_points": 68,
+   "total": 1069,
+   "hits": 0
+  },
+  {
+   "rank": 9,
+   "arrow": "\u25b2",
+   "manager": "Arshaq Razack",
+   "team_name": "ShakeNBake",
+   "entry": 1086057,
+   "gw_points": 68,
+   "total": 1069,
+   "hits": 0
+  },
+  {
+   "rank": 10,
+   "arrow": "\u25b2",
+   "manager": "Anish Joshi",
+   "team_name": "Fiery Raiders",
+   "entry": 256447,
+   "gw_points": 63,
+   "total": 1063,
+   "hits": 4
+  },
+  {
+   "rank": 11,
+   "arrow": "\u25bc",
    "manager": "Rohan Agrawal",
    "team_name": "Southall United",
    "entry": 5582398,
@@ -110,53 +140,23 @@
    "hits": 20
   },
   {
-   "rank": 9,
-   "arrow": "\u25b2",
-   "manager": "Anish Joshi",
-   "team_name": "Fiery Raiders",
-   "entry": 256447,
-   "gw_points": 58,
-   "total": 1058,
-   "hits": 4
-  },
-  {
-   "rank": 10,
+   "rank": 12,
    "arrow": "\u25b2",
    "manager": "prateek gupta",
    "team_name": "sakalaka",
    "entry": 6023506,
-   "gw_points": 92,
-   "total": 1055,
-   "hits": 0
-  },
-  {
-   "rank": 11,
-   "arrow": "\u25bc",
-   "manager": "Aparnesh Mishra",
-   "team_name": "Mishra's 13",
-   "entry": 3181909,
-   "gw_points": 43,
-   "total": 1050,
-   "hits": 0
-  },
-  {
-   "rank": 12,
-   "arrow": "\u25b2",
-   "manager": "Danish Javed",
-   "team_name": "ItDzntMata",
-   "entry": 3323226,
-   "gw_points": 60,
-   "total": 1049,
+   "gw_points": 97,
+   "total": 1060,
    "hits": 0
   },
   {
    "rank": 13,
-   "arrow": "\u25bc",
-   "manager": "Abhiraj Singh",
-   "team_name": "KingOfKings Fc",
-   "entry": 427154,
-   "gw_points": 46,
-   "total": 1047,
+   "arrow": "\u25b2",
+   "manager": "Yash Beohar",
+   "team_name": "Fluente in Football",
+   "entry": 374875,
+   "gw_points": 70,
+   "total": 1057,
    "hits": 0
   },
   {
@@ -165,42 +165,62 @@
    "manager": "Pranshul Jain",
    "team_name": "Carrick Janta Party",
    "entry": 1362641,
-   "gw_points": 46,
-   "total": 1046,
+   "gw_points": 53,
+   "total": 1053,
    "hits": 0
   },
   {
    "rank": 15,
    "arrow": "\u25bc",
-   "manager": "Yash Beohar",
-   "team_name": "Fluente in Football",
-   "entry": 374875,
-   "gw_points": 56,
-   "total": 1043,
+   "manager": "Danish Javed",
+   "team_name": "ItDzntMata",
+   "entry": 3323226,
+   "gw_points": 60,
+   "total": 1049,
    "hits": 0
   },
   {
    "rank": 16,
-   "arrow": "\u25b2",
-   "manager": "Aquib Razack",
-   "team_name": "BattleBorn",
-   "entry": 5926399,
-   "gw_points": 62,
-   "total": 1034,
-   "hits": 0
-  },
-  {
-   "rank": 17,
-   "arrow": "\u25bc",
+   "arrow": "\u2022",
    "manager": "Aditya Vaidya",
    "team_name": "His Name is Diogo",
    "entry": 9695,
-   "gw_points": 55,
-   "total": 1026,
+   "gw_points": 77,
+   "total": 1048,
+   "hits": 4
+  },
+  {
+   "rank": 17,
+   "arrow": "\u25b2",
+   "manager": "Karan Chopra",
+   "team_name": "fpl_26_27",
+   "entry": 5970777,
+   "gw_points": 86,
+   "total": 1047,
    "hits": 4
   },
   {
    "rank": 18,
+   "arrow": "\u2022",
+   "manager": "Aquib Razack",
+   "team_name": "BattleBorn",
+   "entry": 5926399,
+   "gw_points": 73,
+   "total": 1045,
+   "hits": 0
+  },
+  {
+   "rank": 19,
+   "arrow": "\u25b2",
+   "manager": "Rajit Das",
+   "team_name": "FC Teetotallers",
+   "entry": 4837220,
+   "gw_points": 64,
+   "total": 1026,
+   "hits": 0
+  },
+  {
+   "rank": 20,
    "arrow": "\u25bc",
    "manager": "Aayush Khanna",
    "team_name": "Loading...",
@@ -210,33 +230,13 @@
    "hits": 0
   },
   {
-   "rank": 19,
-   "arrow": "\u25b2",
-   "manager": "Karan Chopra",
-   "team_name": "fpl_26_27",
-   "entry": 5970777,
-   "gw_points": 63,
-   "total": 1024,
-   "hits": 4
-  },
-  {
-   "rank": 20,
-   "arrow": "\u2022",
-   "manager": "Rajit Das",
-   "team_name": "FC Teetotallers",
-   "entry": 4837220,
-   "gw_points": 58,
-   "total": 1020,
-   "hits": 0
-  },
-  {
    "rank": 21,
    "arrow": "\u25bc",
    "manager": "Abhinav Premsekhar",
    "team_name": "Totally Szobo",
    "entry": 79306,
-   "gw_points": 35,
-   "total": 1015,
+   "gw_points": 37,
+   "total": 1017,
    "hits": 0
   },
   {
@@ -245,8 +245,8 @@
    "manager": "Varun Khurana",
    "team_name": "Goal Diggers FC",
    "entry": 3909562,
-   "gw_points": 55,
-   "total": 993,
+   "gw_points": 66,
+   "total": 1004,
    "hits": 0
   },
   {
@@ -255,8 +255,8 @@
    "manager": "Deepankar Sachdeva",
    "team_name": "Cment_mixers",
    "entry": 1301167,
-   "gw_points": 42,
-   "total": 988,
+   "gw_points": 49,
+   "total": 995,
    "hits": 24
   },
   {
@@ -265,8 +265,8 @@
    "manager": "Shivanshu Madan",
    "team_name": "Cold Palmer",
    "entry": 2424090,
-   "gw_points": 54,
-   "total": 981,
+   "gw_points": 59,
+   "total": 986,
    "hits": 0
   },
   {
@@ -275,28 +275,28 @@
    "manager": "Naman Agrawal",
    "team_name": "Captn Magnifico",
    "entry": 20569,
-   "gw_points": 27,
-   "total": 959,
+   "gw_points": 46,
+   "total": 978,
    "hits": 0
   },
   {
    "rank": 26,
-   "arrow": "\u25b2",
-   "manager": "Raveesh Kalra",
-   "team_name": "MaSalah",
-   "entry": 2354537,
-   "gw_points": 49,
-   "total": 945,
+   "arrow": "\u2022",
+   "manager": "Abhishek Gupte",
+   "team_name": "Enzotic",
+   "entry": 4688717,
+   "gw_points": 77,
+   "total": 977,
    "hits": 0
   },
   {
    "rank": 27,
-   "arrow": "\u25bc",
-   "manager": "Abhishek Gupte",
-   "team_name": "Enzotic",
-   "entry": 4688717,
-   "gw_points": 41,
-   "total": 941,
+   "arrow": "\u25b2",
+   "manager": "Raveesh Kalra",
+   "team_name": "MaSalah",
+   "entry": 2354537,
+   "gw_points": 71,
+   "total": 967,
    "hits": 0
   },
   {
@@ -305,8 +305,8 @@
    "manager": "Karan Khanna",
    "team_name": "Amad Aura",
    "entry": 3330149,
-   "gw_points": 29,
-   "total": 927,
+   "gw_points": 53,
+   "total": 951,
    "hits": 4
   },
   {
@@ -315,8 +315,8 @@
    "manager": "Dean Jenkins",
    "team_name": "Slumber FC",
    "entry": 5565611,
-   "gw_points": 31,
-   "total": 913,
+   "gw_points": 37,
+   "total": 919,
    "hits": 4
   },
   {
@@ -325,8 +325,8 @@
    "manager": "Nilay jain",
    "team_name": "Redsbay",
    "entry": 4993853,
-   "gw_points": 41,
-   "total": 888,
+   "gw_points": 51,
+   "total": 898,
    "hits": 20
   },
   {
@@ -335,8 +335,8 @@
    "manager": "Pranav Thomas",
    "team_name": "Invincibles",
    "entry": 6514976,
-   "gw_points": 19,
-   "total": 706,
+   "gw_points": 53,
+   "total": 740,
    "hits": 0
   }
  ],
@@ -493,94 +493,6 @@
     ]
    },
    {
-    "manager": "Arshaq Razack",
-    "entry": 1086057,
-    "scores": [
-     64,
-     105,
-     60,
-     76,
-     46,
-     62,
-     73,
-     55,
-     67,
-     65,
-     42,
-     59,
-     54,
-     32,
-     65,
-     76
-    ]
-   },
-   {
-    "manager": "Rohan Agrawal",
-    "entry": 5582398,
-    "scores": [
-     53,
-     102,
-     46,
-     66,
-     50,
-     70,
-     66,
-     60,
-     74,
-     68,
-     39,
-     58,
-     60,
-     42,
-     60,
-     93
-    ]
-   },
-   {
-    "manager": "Anish Joshi",
-    "entry": 256447,
-    "scores": [
-     62,
-     103,
-     43,
-     107,
-     47,
-     82,
-     63,
-     45,
-     56,
-     59,
-     43,
-     43,
-     61,
-     41,
-     63,
-     82
-    ]
-   },
-   {
-    "manager": "prateek gupta",
-    "entry": 6023506,
-    "scores": [
-     29,
-     101,
-     48,
-     69,
-     46,
-     84,
-     74,
-     41,
-     61,
-     72,
-     39,
-     44,
-     65,
-     40,
-     59,
-     91
-    ]
-   },
-   {
     "manager": "Aparnesh Mishra",
     "entry": 3181909,
     "scores": [
@@ -600,28 +512,6 @@
      57,
      64,
      101
-    ]
-   },
-   {
-    "manager": "Danish Javed",
-    "entry": 3323226,
-    "scores": [
-     40,
-     118,
-     55,
-     71,
-     60,
-     80,
-     69,
-     34,
-     58,
-     55,
-     34,
-     59,
-     42,
-     52,
-     76,
-     86
     ]
    },
    {
@@ -647,25 +537,91 @@
     ]
    },
    {
-    "manager": "Pranshul Jain",
-    "entry": 1362641,
+    "manager": "Arshaq Razack",
+    "entry": 1086057,
+    "scores": [
+     64,
+     105,
+     60,
+     76,
+     46,
+     62,
+     73,
+     55,
+     67,
+     65,
+     42,
+     59,
+     54,
+     32,
+     65,
+     76
+    ]
+   },
+   {
+    "manager": "Anish Joshi",
+    "entry": 256447,
+    "scores": [
+     62,
+     103,
+     43,
+     107,
+     47,
+     82,
+     63,
+     45,
+     56,
+     59,
+     43,
+     43,
+     61,
+     41,
+     63,
+     82
+    ]
+   },
+   {
+    "manager": "Rohan Agrawal",
+    "entry": 5582398,
     "scores": [
      53,
-     118,
-     55,
-     71,
+     102,
+     46,
+     66,
+     50,
+     70,
+     66,
+     60,
+     74,
+     68,
+     39,
+     58,
+     60,
+     42,
+     60,
+     93
+    ]
+   },
+   {
+    "manager": "prateek gupta",
+    "entry": 6023506,
+    "scores": [
+     29,
+     101,
      48,
-     63,
-     64,
-     55,
-     64,
-     55,
+     69,
+     46,
+     84,
+     74,
+     41,
+     61,
+     72,
+     39,
+     44,
+     65,
      40,
-     64,
-     43,
-     66,
-     66,
-     75
+     59,
+     91
     ]
    },
    {
@@ -691,25 +647,47 @@
     ]
    },
    {
-    "manager": "Aquib Razack",
-    "entry": 5926399,
+    "manager": "Pranshul Jain",
+    "entry": 1362641,
     "scores": [
-     74,
-     103,
-     45,
-     92,
+     53,
+     118,
+     55,
+     71,
+     48,
+     63,
+     64,
+     55,
+     64,
+     55,
      40,
-     77,
-     67,
-     38,
+     64,
+     43,
+     66,
+     66,
+     75
+    ]
+   },
+   {
+    "manager": "Danish Javed",
+    "entry": 3323226,
+    "scores": [
+     40,
+     118,
+     55,
+     71,
+     60,
+     80,
+     69,
+     34,
      58,
-     58,
-     30,
-     44,
-     46,
-     47,
-     75,
-     78
+     55,
+     34,
+     59,
+     42,
+     52,
+     76,
+     86
     ]
    },
    {
@@ -735,28 +713,6 @@
     ]
    },
    {
-    "manager": "Aayush Khanna",
-    "entry": 2003955,
-    "scores": [
-     42,
-     114,
-     52,
-     75,
-     61,
-     90,
-     73,
-     34,
-     73,
-     53,
-     37,
-     47,
-     60,
-     48,
-     48,
-     68
-    ]
-   },
-   {
     "manager": "Karan Chopra",
     "entry": 5970777,
     "scores": [
@@ -779,6 +735,28 @@
     ]
    },
    {
+    "manager": "Aquib Razack",
+    "entry": 5926399,
+    "scores": [
+     74,
+     103,
+     45,
+     92,
+     40,
+     77,
+     67,
+     38,
+     58,
+     58,
+     30,
+     44,
+     46,
+     47,
+     75,
+     78
+    ]
+   },
+   {
     "manager": "Rajit Das",
     "entry": 4837220,
     "scores": [
@@ -798,6 +776,28 @@
      61,
      67,
      92
+    ]
+   },
+   {
+    "manager": "Aayush Khanna",
+    "entry": 2003955,
+    "scores": [
+     42,
+     114,
+     52,
+     75,
+     61,
+     90,
+     73,
+     34,
+     73,
+     53,
+     37,
+     47,
+     60,
+     48,
+     48,
+     68
     ]
    },
    {
@@ -911,28 +911,6 @@
     ]
    },
    {
-    "manager": "Raveesh Kalra",
-    "entry": 2354537,
-    "scores": [
-     63,
-     109,
-     47,
-     70,
-     51,
-     68,
-     54,
-     62,
-     50,
-     42,
-     37,
-     56,
-     36,
-     36,
-     55,
-     60
-    ]
-   },
-   {
     "manager": "Abhishek Gupte",
     "entry": 4688717,
     "scores": [
@@ -952,6 +930,28 @@
      36,
      63,
      63
+    ]
+   },
+   {
+    "manager": "Raveesh Kalra",
+    "entry": 2354537,
+    "scores": [
+     63,
+     109,
+     47,
+     70,
+     51,
+     68,
+     54,
+     62,
+     50,
+     42,
+     37,
+     56,
+     36,
+     36,
+     55,
+     60
     ]
    },
    {
@@ -1312,6 +1312,12 @@
    "excluded": true
   },
   {
+   "manager": "Aparnesh Mishra",
+   "entry": 3181909,
+   "arrows": 9,
+   "excluded": false
+  },
+  {
    "manager": "Arshaq Razack",
    "entry": 1086057,
    "arrows": 9,
@@ -1320,12 +1326,6 @@
   {
    "manager": "prateek gupta",
    "entry": 6023506,
-   "arrows": 9,
-   "excluded": false
-  },
-  {
-   "manager": "Aparnesh Mishra",
-   "entry": 3181909,
    "arrows": 9,
    "excluded": false
   },
@@ -1354,14 +1354,14 @@
    "excluded": false
   },
   {
-   "manager": "Pranshul Jain",
-   "entry": 1362641,
+   "manager": "Yash Beohar",
+   "entry": 374875,
    "arrows": 8,
    "excluded": false
   },
   {
-   "manager": "Yash Beohar",
-   "entry": 374875,
+   "manager": "Pranshul Jain",
+   "entry": 1362641,
    "arrows": 8,
    "excluded": false
   },
@@ -1744,57 +1744,9 @@
    "last_season": "2025/26"
   },
   {
-   "manager": "Arshaq Razack",
-   "team_name": "ShakeNBake",
-   "league_rank": 7,
-   "seasons": 16,
-   "past_seasons": 15,
-   "best_rank": 6474,
-   "best_season": "2025/26",
-   "avg_rank": 1177681,
-   "last_rank": 6474,
-   "last_season": "2025/26"
-  },
-  {
-   "manager": "Rohan Agrawal",
-   "team_name": "Southall United",
-   "league_rank": 8,
-   "seasons": 6,
-   "past_seasons": 5,
-   "best_rank": 1320699,
-   "best_season": "2020/21",
-   "avg_rank": 2490743,
-   "last_rank": 1861933,
-   "last_season": "2024/25"
-  },
-  {
-   "manager": "Anish Joshi",
-   "team_name": "Fiery Raiders",
-   "league_rank": 9,
-   "seasons": 15,
-   "past_seasons": 14,
-   "best_rank": 281617,
-   "best_season": "2019/20",
-   "avg_rank": 1051323,
-   "last_rank": 1076546,
-   "last_season": "2025/26"
-  },
-  {
-   "manager": "prateek gupta",
-   "team_name": "sakalaka",
-   "league_rank": 10,
-   "seasons": 5,
-   "past_seasons": 4,
-   "best_rank": 117338,
-   "best_season": "2025/26",
-   "avg_rank": 4684930,
-   "last_rank": 117338,
-   "last_season": "2025/26"
-  },
-  {
    "manager": "Aparnesh Mishra",
    "team_name": "Mishra's 13",
-   "league_rank": 11,
+   "league_rank": 7,
    "seasons": 9,
    "past_seasons": 8,
    "best_rank": 334016,
@@ -1804,27 +1756,75 @@
    "last_season": "2025/26"
   },
   {
-   "manager": "Danish Javed",
-   "team_name": "ItDzntMata",
-   "league_rank": 12,
-   "seasons": 6,
-   "past_seasons": 5,
-   "best_rank": 273503,
-   "best_season": "2024/25",
-   "avg_rank": 1994005,
-   "last_rank": 1917309,
-   "last_season": "2025/26"
-  },
-  {
    "manager": "Abhiraj Singh",
    "team_name": "KingOfKings Fc",
-   "league_rank": 13,
+   "league_rank": 8,
    "seasons": 11,
    "past_seasons": 10,
    "best_rank": 28582,
    "best_season": "2021/22",
    "avg_rank": 881388,
    "last_rank": 239490,
+   "last_season": "2025/26"
+  },
+  {
+   "manager": "Arshaq Razack",
+   "team_name": "ShakeNBake",
+   "league_rank": 9,
+   "seasons": 16,
+   "past_seasons": 15,
+   "best_rank": 6474,
+   "best_season": "2025/26",
+   "avg_rank": 1177681,
+   "last_rank": 6474,
+   "last_season": "2025/26"
+  },
+  {
+   "manager": "Anish Joshi",
+   "team_name": "Fiery Raiders",
+   "league_rank": 10,
+   "seasons": 15,
+   "past_seasons": 14,
+   "best_rank": 281617,
+   "best_season": "2019/20",
+   "avg_rank": 1051323,
+   "last_rank": 1076546,
+   "last_season": "2025/26"
+  },
+  {
+   "manager": "Rohan Agrawal",
+   "team_name": "Southall United",
+   "league_rank": 11,
+   "seasons": 6,
+   "past_seasons": 5,
+   "best_rank": 1320699,
+   "best_season": "2020/21",
+   "avg_rank": 2490743,
+   "last_rank": 1861933,
+   "last_season": "2024/25"
+  },
+  {
+   "manager": "prateek gupta",
+   "team_name": "sakalaka",
+   "league_rank": 12,
+   "seasons": 5,
+   "past_seasons": 4,
+   "best_rank": 117338,
+   "best_season": "2025/26",
+   "avg_rank": 4684930,
+   "last_rank": 117338,
+   "last_season": "2025/26"
+  },
+  {
+   "manager": "Yash Beohar",
+   "team_name": "Fluente in Football",
+   "league_rank": 13,
+   "seasons": 10,
+   "past_seasons": 9,
+   "best_rank": 30971,
+   "best_season": "2018/19",
+   "avg_rank": 820221,
+   "last_rank": 58227,
    "last_season": "2025/26"
   },
   {
@@ -1840,33 +1840,21 @@
    "last_season": "2025/26"
   },
   {
-   "manager": "Yash Beohar",
-   "team_name": "Fluente in Football",
+   "manager": "Danish Javed",
+   "team_name": "ItDzntMata",
    "league_rank": 15,
-   "seasons": 10,
-   "past_seasons": 9,
-   "best_rank": 30971,
-   "best_season": "2018/19",
-   "avg_rank": 820221,
-   "last_rank": 58227,
-   "last_season": "2025/26"
-  },
-  {
-   "manager": "Aquib Razack",
-   "team_name": "BattleBorn",
-   "league_rank": 16,
-   "seasons": 14,
-   "past_seasons": 13,
-   "best_rank": 71857,
-   "best_season": "2020/21",
-   "avg_rank": 1929309,
-   "last_rank": 297407,
+   "seasons": 6,
+   "past_seasons": 5,
+   "best_rank": 273503,
+   "best_season": "2024/25",
+   "avg_rank": 1994005,
+   "last_rank": 1917309,
    "last_season": "2025/26"
   },
   {
    "manager": "Aditya Vaidya",
    "team_name": "His Name is Diogo",
-   "league_rank": 17,
+   "league_rank": 16,
    "seasons": 12,
    "past_seasons": 11,
    "best_rank": 15288,
@@ -1876,21 +1864,9 @@
    "last_season": "2025/26"
   },
   {
-   "manager": "Aayush Khanna",
-   "team_name": "Loading...",
-   "league_rank": 18,
-   "seasons": 10,
-   "past_seasons": 9,
-   "best_rank": 486041,
-   "best_season": "2024/25",
-   "avg_rank": 2415786,
-   "last_rank": 1206623,
-   "last_season": "2025/26"
-  },
-  {
    "manager": "Karan Chopra",
    "team_name": "fpl_26_27",
-   "league_rank": 19,
+   "league_rank": 17,
    "seasons": 12,
    "past_seasons": 11,
    "best_rank": 81907,
@@ -1900,15 +1876,39 @@
    "last_season": "2025/26"
   },
   {
+   "manager": "Aquib Razack",
+   "team_name": "BattleBorn",
+   "league_rank": 18,
+   "seasons": 14,
+   "past_seasons": 13,
+   "best_rank": 71857,
+   "best_season": "2020/21",
+   "avg_rank": 1929309,
+   "last_rank": 297407,
+   "last_season": "2025/26"
+  },
+  {
    "manager": "Rajit Das",
    "team_name": "FC Teetotallers",
-   "league_rank": 20,
+   "league_rank": 19,
    "seasons": 7,
    "past_seasons": 6,
    "best_rank": 1615102,
    "best_season": "2024/25",
    "avg_rank": 4234674,
    "last_rank": 6092784,
+   "last_season": "2025/26"
+  },
+  {
+   "manager": "Aayush Khanna",
+   "team_name": "Loading...",
+   "league_rank": 20,
+   "seasons": 10,
+   "past_seasons": 9,
+   "best_rank": 486041,
+   "best_season": "2024/25",
+   "avg_rank": 2415786,
+   "last_rank": 1206623,
    "last_season": "2025/26"
   },
   {
@@ -1972,27 +1972,27 @@
    "last_season": "2025/26"
   },
   {
-   "manager": "Raveesh Kalra",
-   "team_name": "MaSalah",
-   "league_rank": 26,
-   "seasons": 7,
-   "past_seasons": 6,
-   "best_rank": 8917,
-   "best_season": "2021/22",
-   "avg_rank": 2118382,
-   "last_rank": 9146930,
-   "last_season": "2025/26"
-  },
-  {
    "manager": "Abhishek Gupte",
    "team_name": "Enzotic",
-   "league_rank": 27,
+   "league_rank": 26,
    "seasons": 16,
    "past_seasons": 15,
    "best_rank": 37120,
    "best_season": "2014/15",
    "avg_rank": 1571193,
    "last_rank": 3349378,
+   "last_season": "2025/26"
+  },
+  {
+   "manager": "Raveesh Kalra",
+   "team_name": "MaSalah",
+   "league_rank": 27,
+   "seasons": 7,
+   "past_seasons": 6,
+   "best_rank": 8917,
+   "best_season": "2021/22",
+   "avg_rank": 2118382,
+   "last_rank": 9146930,
    "last_season": "2025/26"
   },
   {
@@ -2049,7 +2049,7 @@
    "manager": "Sid Shaurya",
    "team_name": "Old Reijnders Nagar",
    "entry": 5340498,
-   "total": 1144,
+   "total": 1155,
    "played": 16,
    "avg": 67.6,
    "above_avg": 11,
@@ -2079,7 +2079,7 @@
    "manager": "Abhay Rawat",
    "team_name": "115 FC",
    "entry": 3942416,
-   "total": 1131,
+   "total": 1148,
    "played": 16,
    "avg": 67.5,
    "above_avg": 11,
@@ -2109,7 +2109,7 @@
    "manager": "Ajith Thomas Kuthukatt George",
    "team_name": "Onside Offside",
    "entry": 5419891,
-   "total": 1103,
+   "total": 1125,
    "played": 16,
    "avg": 66.3,
    "above_avg": 11,
@@ -2138,7 +2138,7 @@
    "manager": "Ashwin Jose",
    "team_name": "Pole Calmer \ufffd",
    "entry": 5008941,
-   "total": 1096,
+   "total": 1107,
    "played": 16,
    "avg": 65.4,
    "above_avg": 10,
@@ -2168,7 +2168,7 @@
    "manager": "Parakh Tripathy",
    "team_name": "Malisahi Randuas",
    "entry": 4795345,
-   "total": 1086,
+   "total": 1088,
    "played": 16,
    "avg": 63.6,
    "above_avg": 8,
@@ -2198,7 +2198,7 @@
    "manager": "Satweek Nayak",
    "team_name": "Xa bing chilling",
    "entry": 46711,
-   "total": 1074,
+   "total": 1080,
    "played": 16,
    "avg": 64.4,
    "above_avg": 9,
@@ -2225,10 +2225,69 @@
    ]
   },
   {
+   "manager": "Aparnesh Mishra",
+   "team_name": "Mishra's 13",
+   "entry": 3181909,
+   "total": 1072,
+   "played": 16,
+   "avg": 62.9,
+   "above_avg": 8,
+   "cap_return": 215,
+   "high": 101,
+   "high_gw": 16,
+   "low": 38,
+   "low_gw": 3,
+   "transfers": 12,
+   "hits_pts": 0,
+   "hits_n": 0,
+   "bench": 204,
+   "value": 105.5,
+   "value_delta": 5.5,
+   "bank": 1.6,
+   "grank": 651372,
+   "best_jump": 841649,
+   "best_jump_gw": 7,
+   "chips": [
+    "wildcard",
+    "3xc",
+    "bboost"
+   ]
+  },
+  {
+   "manager": "Abhiraj Singh",
+   "team_name": "KingOfKings Fc",
+   "entry": 427154,
+   "total": 1069,
+   "played": 16,
+   "avg": 62.6,
+   "above_avg": 10,
+   "cap_return": 226,
+   "high": 104,
+   "high_gw": 2,
+   "low": 26,
+   "low_gw": 11,
+   "transfers": 10,
+   "hits_pts": 0,
+   "hits_n": 0,
+   "bench": 127,
+   "value": 103.8,
+   "value_delta": 3.8,
+   "bank": 0.2,
+   "grank": 719548,
+   "best_jump": 566988,
+   "best_jump_gw": 10,
+   "chips": [
+    "bboost",
+    "wildcard",
+    "3xc",
+    "freehit"
+   ]
+  },
+  {
    "manager": "Arshaq Razack",
    "team_name": "ShakeNBake",
    "entry": 1086057,
-   "total": 1062,
+   "total": 1069,
    "played": 16,
    "avg": 62.6,
    "above_avg": 11,
@@ -2251,6 +2310,35 @@
     "bboost",
     "3xc",
     "wildcard"
+   ]
+  },
+  {
+   "manager": "Anish Joshi",
+   "team_name": "Fiery Raiders",
+   "entry": 256447,
+   "total": 1063,
+   "played": 16,
+   "avg": 62.5,
+   "above_avg": 7,
+   "cap_return": 214,
+   "high": 107,
+   "high_gw": 4,
+   "low": 41,
+   "low_gw": 14,
+   "transfers": 16,
+   "hits_pts": 4,
+   "hits_n": 1,
+   "bench": 250,
+   "value": 105.2,
+   "value_delta": 5.2,
+   "bank": 3.5,
+   "grank": 550412,
+   "best_jump": 1229264,
+   "best_jump_gw": 4,
+   "chips": [
+    "bboost",
+    "wildcard",
+    "3xc"
    ]
   },
   {
@@ -2283,39 +2371,10 @@
    ]
   },
   {
-   "manager": "Anish Joshi",
-   "team_name": "Fiery Raiders",
-   "entry": 256447,
-   "total": 1058,
-   "played": 16,
-   "avg": 62.5,
-   "above_avg": 7,
-   "cap_return": 214,
-   "high": 107,
-   "high_gw": 4,
-   "low": 41,
-   "low_gw": 14,
-   "transfers": 16,
-   "hits_pts": 4,
-   "hits_n": 1,
-   "bench": 250,
-   "value": 105.2,
-   "value_delta": 5.2,
-   "bank": 3.5,
-   "grank": 550412,
-   "best_jump": 1229264,
-   "best_jump_gw": 4,
-   "chips": [
-    "bboost",
-    "wildcard",
-    "3xc"
-   ]
-  },
-  {
    "manager": "prateek gupta",
    "team_name": "sakalaka",
    "entry": 6023506,
-   "total": 1055,
+   "total": 1060,
    "played": 16,
    "avg": 60.2,
    "above_avg": 7,
@@ -2342,32 +2401,62 @@
    ]
   },
   {
-   "manager": "Aparnesh Mishra",
-   "team_name": "Mishra's 13",
-   "entry": 3181909,
-   "total": 1050,
+   "manager": "Yash Beohar",
+   "team_name": "Fluente in Football",
+   "entry": 374875,
+   "total": 1057,
    "played": 16,
-   "avg": 62.9,
+   "avg": 61.7,
    "above_avg": 8,
-   "cap_return": 215,
-   "high": 101,
-   "high_gw": 16,
-   "low": 38,
-   "low_gw": 3,
-   "transfers": 12,
+   "cap_return": 261,
+   "high": 107,
+   "high_gw": 2,
+   "low": 32,
+   "low_gw": 11,
+   "transfers": 14,
    "hits_pts": 0,
    "hits_n": 0,
-   "bench": 204,
-   "value": 105.5,
-   "value_delta": 5.5,
-   "bank": 1.6,
-   "grank": 651372,
-   "best_jump": 841649,
-   "best_jump_gw": 7,
+   "bench": 108,
+   "value": 102.5,
+   "value_delta": 2.5,
+   "bank": 1.0,
+   "grank": 779397,
+   "best_jump": 1034411,
+   "best_jump_gw": 2,
    "chips": [
+    "bboost",
     "wildcard",
     "3xc",
-    "bboost"
+    "freehit"
+   ]
+  },
+  {
+   "manager": "Pranshul Jain",
+   "team_name": "Carrick Janta Party",
+   "entry": 1362641,
+   "total": 1053,
+   "played": 16,
+   "avg": 62.5,
+   "above_avg": 8,
+   "cap_return": 265,
+   "high": 118,
+   "high_gw": 2,
+   "low": 40,
+   "low_gw": 11,
+   "transfers": 13,
+   "hits_pts": 0,
+   "hits_n": 0,
+   "bench": 199,
+   "value": 104.4,
+   "value_delta": 4.4,
+   "bank": 1.1,
+   "grank": 740091,
+   "best_jump": 3039834,
+   "best_jump_gw": 2,
+   "chips": [
+    "3xc",
+    "wildcard",
+    "freehit"
    ]
   },
   {
@@ -2400,99 +2489,68 @@
    ]
   },
   {
-   "manager": "Abhiraj Singh",
-   "team_name": "KingOfKings Fc",
-   "entry": 427154,
+   "manager": "Aditya Vaidya",
+   "team_name": "His Name is Diogo",
+   "entry": 9695,
+   "total": 1048,
+   "played": 16,
+   "avg": 60.9,
+   "above_avg": 9,
+   "cap_return": 213,
+   "high": 87,
+   "high_gw": 16,
+   "low": 39,
+   "low_gw": 14,
+   "transfers": 15,
+   "hits_pts": 4,
+   "hits_n": 1,
+   "bench": 151,
+   "value": 104.1,
+   "value_delta": 4.1,
+   "bank": 1.2,
+   "grank": 1142309,
+   "best_jump": 3395267,
+   "best_jump_gw": 3,
+   "chips": [
+    "3xc",
+    "wildcard",
+    "bboost",
+    "freehit"
+   ]
+  },
+  {
+   "manager": "Karan Chopra",
+   "team_name": "fpl_26_27",
+   "entry": 5970777,
    "total": 1047,
    "played": 16,
-   "avg": 62.6,
-   "above_avg": 10,
-   "cap_return": 226,
-   "high": 104,
-   "high_gw": 2,
-   "low": 26,
-   "low_gw": 11,
-   "transfers": 10,
-   "hits_pts": 0,
-   "hits_n": 0,
-   "bench": 127,
-   "value": 103.8,
-   "value_delta": 3.8,
-   "bank": 0.2,
-   "grank": 719548,
-   "best_jump": 566988,
-   "best_jump_gw": 10,
-   "chips": [
-    "bboost",
-    "wildcard",
-    "3xc",
-    "freehit"
-   ]
-  },
-  {
-   "manager": "Pranshul Jain",
-   "team_name": "Carrick Janta Party",
-   "entry": 1362641,
-   "total": 1046,
-   "played": 16,
-   "avg": 62.5,
+   "avg": 60.1,
    "above_avg": 8,
-   "cap_return": 265,
-   "high": 118,
-   "high_gw": 2,
-   "low": 40,
-   "low_gw": 11,
-   "transfers": 13,
-   "hits_pts": 0,
-   "hits_n": 0,
-   "bench": 199,
-   "value": 104.4,
-   "value_delta": 4.4,
-   "bank": 1.1,
-   "grank": 740091,
-   "best_jump": 3039834,
-   "best_jump_gw": 2,
+   "cap_return": 198,
+   "high": 87,
+   "high_gw": 16,
+   "low": 45,
+   "low_gw": 8,
+   "transfers": 16,
+   "hits_pts": 4,
+   "hits_n": 1,
+   "bench": 241,
+   "value": 103.9,
+   "value_delta": 3.9,
+   "bank": 2.1,
+   "grank": 1193634,
+   "best_jump": 1196618,
+   "best_jump_gw": 6,
    "chips": [
-    "3xc",
     "wildcard",
-    "freehit"
-   ]
-  },
-  {
-   "manager": "Yash Beohar",
-   "team_name": "Fluente in Football",
-   "entry": 374875,
-   "total": 1043,
-   "played": 16,
-   "avg": 61.7,
-   "above_avg": 8,
-   "cap_return": 261,
-   "high": 107,
-   "high_gw": 2,
-   "low": 32,
-   "low_gw": 11,
-   "transfers": 14,
-   "hits_pts": 0,
-   "hits_n": 0,
-   "bench": 108,
-   "value": 102.5,
-   "value_delta": 2.5,
-   "bank": 1.0,
-   "grank": 779397,
-   "best_jump": 1034411,
-   "best_jump_gw": 2,
-   "chips": [
-    "bboost",
-    "wildcard",
-    "3xc",
-    "freehit"
+    "bboost"
    ]
   },
   {
    "manager": "Aquib Razack",
    "team_name": "BattleBorn",
    "entry": 5926399,
-   "total": 1034,
+   "total": 1045,
    "played": 16,
    "avg": 60.8,
    "above_avg": 7,
@@ -2517,32 +2575,32 @@
    ]
   },
   {
-   "manager": "Aditya Vaidya",
-   "team_name": "His Name is Diogo",
-   "entry": 9695,
+   "manager": "Rajit Das",
+   "team_name": "FC Teetotallers",
+   "entry": 4837220,
    "total": 1026,
    "played": 16,
-   "avg": 60.9,
-   "above_avg": 9,
-   "cap_return": 213,
-   "high": 87,
+   "avg": 60.1,
+   "above_avg": 8,
+   "cap_return": 233,
+   "high": 92,
    "high_gw": 16,
-   "low": 39,
-   "low_gw": 14,
-   "transfers": 15,
-   "hits_pts": 4,
-   "hits_n": 1,
-   "bench": 151,
-   "value": 104.1,
-   "value_delta": 4.1,
-   "bank": 1.2,
-   "grank": 1142309,
-   "best_jump": 3395267,
-   "best_jump_gw": 3,
+   "low": 29,
+   "low_gw": 11,
+   "transfers": 14,
+   "hits_pts": 0,
+   "hits_n": 0,
+   "bench": 245,
+   "value": 102.4,
+   "value_delta": 2.4,
+   "bank": 0.5,
+   "grank": 1282350,
+   "best_jump": 1595922,
+   "best_jump_gw": 2,
    "chips": [
+    "bboost",
     "3xc",
     "wildcard",
-    "bboost",
     "freehit"
    ]
   },
@@ -2577,68 +2635,10 @@
    ]
   },
   {
-   "manager": "Karan Chopra",
-   "team_name": "fpl_26_27",
-   "entry": 5970777,
-   "total": 1024,
-   "played": 16,
-   "avg": 60.1,
-   "above_avg": 8,
-   "cap_return": 198,
-   "high": 87,
-   "high_gw": 16,
-   "low": 45,
-   "low_gw": 8,
-   "transfers": 16,
-   "hits_pts": 4,
-   "hits_n": 1,
-   "bench": 241,
-   "value": 103.9,
-   "value_delta": 3.9,
-   "bank": 2.1,
-   "grank": 1193634,
-   "best_jump": 1196618,
-   "best_jump_gw": 6,
-   "chips": [
-    "wildcard",
-    "bboost"
-   ]
-  },
-  {
-   "manager": "Rajit Das",
-   "team_name": "FC Teetotallers",
-   "entry": 4837220,
-   "total": 1020,
-   "played": 16,
-   "avg": 60.1,
-   "above_avg": 8,
-   "cap_return": 233,
-   "high": 92,
-   "high_gw": 16,
-   "low": 29,
-   "low_gw": 11,
-   "transfers": 14,
-   "hits_pts": 0,
-   "hits_n": 0,
-   "bench": 245,
-   "value": 102.4,
-   "value_delta": 2.4,
-   "bank": 0.5,
-   "grank": 1282350,
-   "best_jump": 1595922,
-   "best_jump_gw": 2,
-   "chips": [
-    "bboost",
-    "3xc",
-    "wildcard",
-    "freehit"
-   ]
-  },
-  {
    "manager": "Abhinav Premsekhar",
    "team_name": "Totally Szobo",
    "entry": 79306,
-   "total": 1015,
+   "total": 1017,
    "played": 16,
    "avg": 61.2,
    "above_avg": 10,
@@ -2668,7 +2668,7 @@
    "manager": "Varun Khurana",
    "team_name": "Goal Diggers FC",
    "entry": 3909562,
-   "total": 993,
+   "total": 1004,
    "played": 16,
    "avg": 58.6,
    "above_avg": 7,
@@ -2698,7 +2698,7 @@
    "manager": "Deepankar Sachdeva",
    "team_name": "Cment_mixers",
    "entry": 1301167,
-   "total": 988,
+   "total": 995,
    "played": 16,
    "avg": 59.1,
    "above_avg": 5,
@@ -2727,7 +2727,7 @@
    "manager": "Shivanshu Madan",
    "team_name": "Cold Palmer",
    "entry": 2424090,
-   "total": 981,
+   "total": 986,
    "played": 16,
    "avg": 57.9,
    "above_avg": 7,
@@ -2756,7 +2756,7 @@
    "manager": "Naman Agrawal",
    "team_name": "Captn Magnifico",
    "entry": 20569,
-   "total": 959,
+   "total": 978,
    "played": 16,
    "avg": 58.2,
    "above_avg": 8,
@@ -2782,39 +2782,10 @@
    ]
   },
   {
-   "manager": "Raveesh Kalra",
-   "team_name": "MaSalah",
-   "entry": 2354537,
-   "total": 945,
-   "played": 16,
-   "avg": 56.0,
-   "above_avg": 5,
-   "cap_return": 206,
-   "high": 109,
-   "high_gw": 2,
-   "low": 36,
-   "low_gw": 13,
-   "transfers": 13,
-   "hits_pts": 0,
-   "hits_n": 0,
-   "bench": 160,
-   "value": 103.1,
-   "value_delta": 3.1,
-   "bank": 2.2,
-   "grank": 3708627,
-   "best_jump": 878473,
-   "best_jump_gw": 2,
-   "chips": [
-    "bboost",
-    "wildcard",
-    "3xc"
-   ]
-  },
-  {
    "manager": "Abhishek Gupte",
    "team_name": "Enzotic",
    "entry": 4688717,
-   "total": 941,
+   "total": 977,
    "played": 16,
    "avg": 56.2,
    "above_avg": 6,
@@ -2840,10 +2811,39 @@
    ]
   },
   {
+   "manager": "Raveesh Kalra",
+   "team_name": "MaSalah",
+   "entry": 2354537,
+   "total": 967,
+   "played": 16,
+   "avg": 56.0,
+   "above_avg": 5,
+   "cap_return": 206,
+   "high": 109,
+   "high_gw": 2,
+   "low": 36,
+   "low_gw": 13,
+   "transfers": 13,
+   "hits_pts": 0,
+   "hits_n": 0,
+   "bench": 160,
+   "value": 103.1,
+   "value_delta": 3.1,
+   "bank": 2.2,
+   "grank": 3708627,
+   "best_jump": 878473,
+   "best_jump_gw": 2,
+   "chips": [
+    "bboost",
+    "wildcard",
+    "3xc"
+   ]
+  },
+  {
    "manager": "Karan Khanna",
    "team_name": "Amad Aura",
    "entry": 3330149,
-   "total": 927,
+   "total": 951,
    "played": 16,
    "avg": 56.1,
    "above_avg": 6,
@@ -2872,7 +2872,7 @@
    "manager": "Dean Jenkins",
    "team_name": "Slumber FC",
    "entry": 5565611,
-   "total": 913,
+   "total": 919,
    "played": 16,
    "avg": 55.1,
    "above_avg": 5,
@@ -2902,7 +2902,7 @@
    "manager": "Nilay jain",
    "team_name": "Redsbay",
    "entry": 4993853,
-   "total": 888,
+   "total": 898,
    "played": 16,
    "avg": 52.9,
    "above_avg": 5,
@@ -2930,7 +2930,7 @@
    "manager": "Pranav Thomas",
    "team_name": "Invincibles",
    "entry": 6514976,
-   "total": 706,
+   "total": 740,
    "played": 16,
    "avg": 42.9,
    "above_avg": 3,
@@ -3541,6 +3541,202 @@
     "cap": 28
    }
   ],
+  "3181909": [
+   {
+    "gw": 1,
+    "net": 59,
+    "orank": 1987556,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 96,
+    "orank": 1534195,
+    "cap": 26
+   },
+   {
+    "gw": 3,
+    "net": 38,
+    "orank": 3198740,
+    "cap": 18
+   },
+   {
+    "gw": 4,
+    "net": 77,
+    "orank": 2778338,
+    "cap": 24
+   },
+   {
+    "gw": 5,
+    "net": 48,
+    "orank": 2831164,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 68,
+    "orank": 2451033,
+    "cap": 4
+   },
+   {
+    "gw": 7,
+    "net": 80,
+    "orank": 1609384,
+    "cap": 39
+   },
+   {
+    "gw": 8,
+    "net": 57,
+    "orank": 1148451,
+    "cap": 0
+   },
+   {
+    "gw": 9,
+    "net": 53,
+    "orank": 1220421,
+    "cap": 4
+   },
+   {
+    "gw": 10,
+    "net": 55,
+    "orank": 1467732,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 46,
+    "orank": 1148096,
+    "cap": 4
+   },
+   {
+    "gw": 12,
+    "net": 68,
+    "orank": 705158,
+    "cap": 14
+   },
+   {
+    "gw": 13,
+    "net": 40,
+    "orank": 918878,
+    "cap": 4
+   },
+   {
+    "gw": 14,
+    "net": 57,
+    "orank": 733901,
+    "cap": 26
+   },
+   {
+    "gw": 15,
+    "net": 64,
+    "orank": 747881,
+    "cap": 4
+   },
+   {
+    "gw": 16,
+    "net": 101,
+    "orank": 497871,
+    "cap": 28
+   }
+  ],
+  "427154": [
+   {
+    "gw": 1,
+    "net": 73,
+    "orank": 344108,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 104,
+    "orank": 255722,
+    "cap": 46
+   },
+   {
+    "gw": 3,
+    "net": 37,
+    "orank": 994664,
+    "cap": 18
+   },
+   {
+    "gw": 4,
+    "net": 91,
+    "orank": 528537,
+    "cap": 10
+   },
+   {
+    "gw": 5,
+    "net": 43,
+    "orank": 812352,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 59,
+    "orank": 1219150,
+    "cap": 16
+   },
+   {
+    "gw": 7,
+    "net": 66,
+    "orank": 1286578,
+    "cap": 26
+   },
+   {
+    "gw": 8,
+    "net": 44,
+    "orank": 1400879,
+    "cap": 0
+   },
+   {
+    "gw": 9,
+    "net": 50,
+    "orank": 1568974,
+    "cap": 4
+   },
+   {
+    "gw": 10,
+    "net": 78,
+    "orank": 1001986,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 26,
+    "orank": 1341903,
+    "cap": 6
+   },
+   {
+    "gw": 12,
+    "net": 54,
+    "orank": 1250186,
+    "cap": 8
+   },
+   {
+    "gw": 13,
+    "net": 53,
+    "orank": 1110316,
+    "cap": 2
+   },
+   {
+    "gw": 14,
+    "net": 69,
+    "orank": 635416,
+    "cap": 32
+   },
+   {
+    "gw": 15,
+    "net": 69,
+    "orank": 563429,
+    "cap": 12
+   },
+   {
+    "gw": 16,
+    "net": 85,
+    "orank": 588300,
+    "cap": 26
+   }
+  ],
   "1086057": [
    {
     "gw": 1,
@@ -3636,6 +3832,104 @@
     "gw": 16,
     "net": 76,
     "orank": 596551,
+    "cap": 26
+   }
+  ],
+  "256447": [
+   {
+    "gw": 1,
+    "net": 62,
+    "orank": 1436683,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 103,
+    "orank": 765925,
+    "cap": 26
+   },
+   {
+    "gw": 3,
+    "net": 43,
+    "orank": 1496797,
+    "cap": 18
+   },
+   {
+    "gw": 4,
+    "net": 107,
+    "orank": 267533,
+    "cap": 24
+   },
+   {
+    "gw": 5,
+    "net": 47,
+    "orank": 352905,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 82,
+    "orank": 161939,
+    "cap": 4
+   },
+   {
+    "gw": 7,
+    "net": 63,
+    "orank": 275226,
+    "cap": 26
+   },
+   {
+    "gw": 8,
+    "net": 45,
+    "orank": 324175,
+    "cap": 16
+   },
+   {
+    "gw": 9,
+    "net": 56,
+    "orank": 381646,
+    "cap": 4
+   },
+   {
+    "gw": 10,
+    "net": 59,
+    "orank": 481356,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 43,
+    "orank": 382167,
+    "cap": 6
+   },
+   {
+    "gw": 12,
+    "net": 43,
+    "orank": 549496,
+    "cap": 4
+   },
+   {
+    "gw": 13,
+    "net": 61,
+    "orank": 362997,
+    "cap": 16
+   },
+   {
+    "gw": 14,
+    "net": 41,
+    "orank": 504300,
+    "cap": 12
+   },
+   {
+    "gw": 15,
+    "net": 63,
+    "orank": 541486,
+    "cap": 12
+   },
+   {
+    "gw": 16,
+    "net": 82,
+    "orank": 615755,
     "cap": 26
    }
   ],
@@ -3737,104 +4031,6 @@
     "cap": 4
    }
   ],
-  "256447": [
-   {
-    "gw": 1,
-    "net": 62,
-    "orank": 1436683,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 103,
-    "orank": 765925,
-    "cap": 26
-   },
-   {
-    "gw": 3,
-    "net": 43,
-    "orank": 1496797,
-    "cap": 18
-   },
-   {
-    "gw": 4,
-    "net": 107,
-    "orank": 267533,
-    "cap": 24
-   },
-   {
-    "gw": 5,
-    "net": 47,
-    "orank": 352905,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 82,
-    "orank": 161939,
-    "cap": 4
-   },
-   {
-    "gw": 7,
-    "net": 63,
-    "orank": 275226,
-    "cap": 26
-   },
-   {
-    "gw": 8,
-    "net": 45,
-    "orank": 324175,
-    "cap": 16
-   },
-   {
-    "gw": 9,
-    "net": 56,
-    "orank": 381646,
-    "cap": 4
-   },
-   {
-    "gw": 10,
-    "net": 59,
-    "orank": 481356,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 43,
-    "orank": 382167,
-    "cap": 6
-   },
-   {
-    "gw": 12,
-    "net": 43,
-    "orank": 549496,
-    "cap": 4
-   },
-   {
-    "gw": 13,
-    "net": 61,
-    "orank": 362997,
-    "cap": 16
-   },
-   {
-    "gw": 14,
-    "net": 41,
-    "orank": 504300,
-    "cap": 12
-   },
-   {
-    "gw": 15,
-    "net": 63,
-    "orank": 541486,
-    "cap": 12
-   },
-   {
-    "gw": 16,
-    "net": 82,
-    "orank": 615755,
-    "cap": 26
-   }
-  ],
   "6023506": [
    {
     "gw": 1,
@@ -3930,398 +4126,6 @@
     "gw": 16,
     "net": 91,
     "orank": 1403384,
-    "cap": 26
-   }
-  ],
-  "3181909": [
-   {
-    "gw": 1,
-    "net": 59,
-    "orank": 1987556,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 96,
-    "orank": 1534195,
-    "cap": 26
-   },
-   {
-    "gw": 3,
-    "net": 38,
-    "orank": 3198740,
-    "cap": 18
-   },
-   {
-    "gw": 4,
-    "net": 77,
-    "orank": 2778338,
-    "cap": 24
-   },
-   {
-    "gw": 5,
-    "net": 48,
-    "orank": 2831164,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 68,
-    "orank": 2451033,
-    "cap": 4
-   },
-   {
-    "gw": 7,
-    "net": 80,
-    "orank": 1609384,
-    "cap": 39
-   },
-   {
-    "gw": 8,
-    "net": 57,
-    "orank": 1148451,
-    "cap": 0
-   },
-   {
-    "gw": 9,
-    "net": 53,
-    "orank": 1220421,
-    "cap": 4
-   },
-   {
-    "gw": 10,
-    "net": 55,
-    "orank": 1467732,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 46,
-    "orank": 1148096,
-    "cap": 4
-   },
-   {
-    "gw": 12,
-    "net": 68,
-    "orank": 705158,
-    "cap": 14
-   },
-   {
-    "gw": 13,
-    "net": 40,
-    "orank": 918878,
-    "cap": 4
-   },
-   {
-    "gw": 14,
-    "net": 57,
-    "orank": 733901,
-    "cap": 26
-   },
-   {
-    "gw": 15,
-    "net": 64,
-    "orank": 747881,
-    "cap": 4
-   },
-   {
-    "gw": 16,
-    "net": 101,
-    "orank": 497871,
-    "cap": 28
-   }
-  ],
-  "3323226": [
-   {
-    "gw": 1,
-    "net": 40,
-    "orank": 7094513,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 118,
-    "orank": 1213143,
-    "cap": 46
-   },
-   {
-    "gw": 3,
-    "net": 55,
-    "orank": 1065607,
-    "cap": 27
-   },
-   {
-    "gw": 4,
-    "net": 71,
-    "orank": 1622014,
-    "cap": 18
-   },
-   {
-    "gw": 5,
-    "net": 60,
-    "orank": 996186,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 80,
-    "orank": 547376,
-    "cap": 12
-   },
-   {
-    "gw": 7,
-    "net": 69,
-    "orank": 569690,
-    "cap": 26
-   },
-   {
-    "gw": 8,
-    "net": 34,
-    "orank": 1000945,
-    "cap": 0
-   },
-   {
-    "gw": 9,
-    "net": 58,
-    "orank": 924987,
-    "cap": 4
-   },
-   {
-    "gw": 10,
-    "net": 55,
-    "orank": 1164262,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 34,
-    "orank": 1251719,
-    "cap": 4
-   },
-   {
-    "gw": 12,
-    "net": 59,
-    "orank": 1012778,
-    "cap": 14
-   },
-   {
-    "gw": 13,
-    "net": 42,
-    "orank": 1196902,
-    "cap": 16
-   },
-   {
-    "gw": 14,
-    "net": 52,
-    "orank": 1104501,
-    "cap": 12
-   },
-   {
-    "gw": 15,
-    "net": 76,
-    "orank": 821154,
-    "cap": 12
-   },
-   {
-    "gw": 16,
-    "net": 86,
-    "orank": 805318,
-    "cap": 26
-   }
-  ],
-  "427154": [
-   {
-    "gw": 1,
-    "net": 73,
-    "orank": 344108,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 104,
-    "orank": 255722,
-    "cap": 46
-   },
-   {
-    "gw": 3,
-    "net": 37,
-    "orank": 994664,
-    "cap": 18
-   },
-   {
-    "gw": 4,
-    "net": 91,
-    "orank": 528537,
-    "cap": 10
-   },
-   {
-    "gw": 5,
-    "net": 43,
-    "orank": 812352,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 59,
-    "orank": 1219150,
-    "cap": 16
-   },
-   {
-    "gw": 7,
-    "net": 66,
-    "orank": 1286578,
-    "cap": 26
-   },
-   {
-    "gw": 8,
-    "net": 44,
-    "orank": 1400879,
-    "cap": 0
-   },
-   {
-    "gw": 9,
-    "net": 50,
-    "orank": 1568974,
-    "cap": 4
-   },
-   {
-    "gw": 10,
-    "net": 78,
-    "orank": 1001986,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 26,
-    "orank": 1341903,
-    "cap": 6
-   },
-   {
-    "gw": 12,
-    "net": 54,
-    "orank": 1250186,
-    "cap": 8
-   },
-   {
-    "gw": 13,
-    "net": 53,
-    "orank": 1110316,
-    "cap": 2
-   },
-   {
-    "gw": 14,
-    "net": 69,
-    "orank": 635416,
-    "cap": 32
-   },
-   {
-    "gw": 15,
-    "net": 69,
-    "orank": 563429,
-    "cap": 12
-   },
-   {
-    "gw": 16,
-    "net": 85,
-    "orank": 588300,
-    "cap": 26
-   }
-  ],
-  "1362641": [
-   {
-    "gw": 1,
-    "net": 53,
-    "orank": 3482299,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 118,
-    "orank": 442465,
-    "cap": 46
-   },
-   {
-    "gw": 3,
-    "net": 55,
-    "orank": 408916,
-    "cap": 27
-   },
-   {
-    "gw": 4,
-    "net": 71,
-    "orank": 866801,
-    "cap": 10
-   },
-   {
-    "gw": 5,
-    "net": 48,
-    "orank": 953327,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 63,
-    "orank": 1156782,
-    "cap": 12
-   },
-   {
-    "gw": 7,
-    "net": 64,
-    "orank": 1324735,
-    "cap": 26
-   },
-   {
-    "gw": 8,
-    "net": 55,
-    "orank": 986857,
-    "cap": 16
-   },
-   {
-    "gw": 9,
-    "net": 64,
-    "orank": 743533,
-    "cap": 4
-   },
-   {
-    "gw": 10,
-    "net": 55,
-    "orank": 969821,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 40,
-    "orank": 884034,
-    "cap": 4
-   },
-   {
-    "gw": 12,
-    "net": 64,
-    "orank": 598757,
-    "cap": 14
-   },
-   {
-    "gw": 13,
-    "net": 43,
-    "orank": 729253,
-    "cap": 16
-   },
-   {
-    "gw": 14,
-    "net": 66,
-    "orank": 432030,
-    "cap": 32
-   },
-   {
-    "gw": 15,
-    "net": 66,
-    "orank": 426464,
-    "cap": 12
-   },
-   {
-    "gw": 16,
-    "net": 75,
-    "orank": 608841,
     "cap": 26
    }
   ],
@@ -4423,101 +4227,199 @@
     "cap": 26
    }
   ],
-  "5926399": [
+  "1362641": [
    {
     "gw": 1,
-    "net": 74,
-    "orank": 279827,
+    "net": 53,
+    "orank": 3482299,
     "cap": 4
    },
    {
     "gw": 2,
-    "net": 103,
-    "orank": 255722,
+    "net": 118,
+    "orank": 442465,
     "cap": 46
    },
    {
     "gw": 3,
-    "net": 45,
-    "orank": 544926,
-    "cap": 18
+    "net": 55,
+    "orank": 408916,
+    "cap": 27
    },
    {
     "gw": 4,
-    "net": 92,
-    "orank": 278598,
+    "net": 71,
+    "orank": 866801,
     "cap": 10
    },
    {
     "gw": 5,
-    "net": 40,
-    "orank": 572645,
+    "net": 48,
+    "orank": 953327,
     "cap": 12
    },
    {
     "gw": 6,
-    "net": 77,
-    "orank": 366004,
-    "cap": 4
+    "net": 63,
+    "orank": 1156782,
+    "cap": 12
    },
    {
     "gw": 7,
-    "net": 67,
-    "orank": 440738,
+    "net": 64,
+    "orank": 1324735,
     "cap": 26
    },
    {
     "gw": 8,
-    "net": 38,
-    "orank": 688878,
-    "cap": -2
+    "net": 55,
+    "orank": 986857,
+    "cap": 16
    },
    {
     "gw": 9,
-    "net": 58,
-    "orank": 664912,
+    "net": 64,
+    "orank": 743533,
     "cap": 4
    },
    {
     "gw": 10,
-    "net": 58,
-    "orank": 802919,
+    "net": 55,
+    "orank": 969821,
     "cap": 4
    },
    {
     "gw": 11,
-    "net": 30,
-    "orank": 991699,
+    "net": 40,
+    "orank": 884034,
     "cap": 4
    },
    {
     "gw": 12,
-    "net": 44,
-    "orank": 1206824,
-    "cap": 18
+    "net": 64,
+    "orank": 598757,
+    "cap": 14
    },
    {
     "gw": 13,
-    "net": 46,
-    "orank": 1280539,
+    "net": 43,
+    "orank": 729253,
     "cap": 16
    },
    {
     "gw": 14,
-    "net": 47,
-    "orank": 1322044,
-    "cap": 12
+    "net": 66,
+    "orank": 432030,
+    "cap": 32
    },
    {
     "gw": 15,
-    "net": 75,
-    "orank": 1017165,
+    "net": 66,
+    "orank": 426464,
     "cap": 12
    },
    {
     "gw": 16,
-    "net": 78,
-    "orank": 1171202,
+    "net": 75,
+    "orank": 608841,
+    "cap": 26
+   }
+  ],
+  "3323226": [
+   {
+    "gw": 1,
+    "net": 40,
+    "orank": 7094513,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 118,
+    "orank": 1213143,
+    "cap": 46
+   },
+   {
+    "gw": 3,
+    "net": 55,
+    "orank": 1065607,
+    "cap": 27
+   },
+   {
+    "gw": 4,
+    "net": 71,
+    "orank": 1622014,
+    "cap": 18
+   },
+   {
+    "gw": 5,
+    "net": 60,
+    "orank": 996186,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 80,
+    "orank": 547376,
+    "cap": 12
+   },
+   {
+    "gw": 7,
+    "net": 69,
+    "orank": 569690,
+    "cap": 26
+   },
+   {
+    "gw": 8,
+    "net": 34,
+    "orank": 1000945,
+    "cap": 0
+   },
+   {
+    "gw": 9,
+    "net": 58,
+    "orank": 924987,
+    "cap": 4
+   },
+   {
+    "gw": 10,
+    "net": 55,
+    "orank": 1164262,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 34,
+    "orank": 1251719,
+    "cap": 4
+   },
+   {
+    "gw": 12,
+    "net": 59,
+    "orank": 1012778,
+    "cap": 14
+   },
+   {
+    "gw": 13,
+    "net": 42,
+    "orank": 1196902,
+    "cap": 16
+   },
+   {
+    "gw": 14,
+    "net": 52,
+    "orank": 1104501,
+    "cap": 12
+   },
+   {
+    "gw": 15,
+    "net": 76,
+    "orank": 821154,
+    "cap": 12
+   },
+   {
+    "gw": 16,
+    "net": 86,
+    "orank": 805318,
     "cap": 26
    }
   ],
@@ -4619,104 +4521,6 @@
     "cap": 26
    }
   ],
-  "2003955": [
-   {
-    "gw": 1,
-    "net": 42,
-    "orank": 6633922,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 114,
-    "orank": 1383722,
-    "cap": 22
-   },
-   {
-    "gw": 3,
-    "net": 52,
-    "orank": 1516623,
-    "cap": 27
-   },
-   {
-    "gw": 4,
-    "net": 75,
-    "orank": 1711492,
-    "cap": 4
-   },
-   {
-    "gw": 5,
-    "net": 61,
-    "orank": 1003072,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 90,
-    "orank": 311734,
-    "cap": 18
-   },
-   {
-    "gw": 7,
-    "net": 73,
-    "orank": 275226,
-    "cap": 12
-   },
-   {
-    "gw": 8,
-    "net": 34,
-    "orank": 560281,
-    "cap": 2
-   },
-   {
-    "gw": 9,
-    "net": 73,
-    "orank": 279389,
-    "cap": 16
-   },
-   {
-    "gw": 10,
-    "net": 53,
-    "orank": 471467,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 37,
-    "orank": 475714,
-    "cap": 4
-   },
-   {
-    "gw": 12,
-    "net": 47,
-    "orank": 578983,
-    "cap": 14
-   },
-   {
-    "gw": 13,
-    "net": 60,
-    "orank": 396984,
-    "cap": 20
-   },
-   {
-    "gw": 14,
-    "net": 48,
-    "orank": 434940,
-    "cap": 4
-   },
-   {
-    "gw": 15,
-    "net": 48,
-    "orank": 732851,
-    "cap": 6
-   },
-   {
-    "gw": 16,
-    "net": 68,
-    "orank": 1106701,
-    "cap": 4
-   }
-  ],
   "5970777": [
    {
     "gw": 1,
@@ -4812,6 +4616,104 @@
     "gw": 16,
     "net": 87,
     "orank": 1469425,
+    "cap": 26
+   }
+  ],
+  "5926399": [
+   {
+    "gw": 1,
+    "net": 74,
+    "orank": 279827,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 103,
+    "orank": 255722,
+    "cap": 46
+   },
+   {
+    "gw": 3,
+    "net": 45,
+    "orank": 544926,
+    "cap": 18
+   },
+   {
+    "gw": 4,
+    "net": 92,
+    "orank": 278598,
+    "cap": 10
+   },
+   {
+    "gw": 5,
+    "net": 40,
+    "orank": 572645,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 77,
+    "orank": 366004,
+    "cap": 4
+   },
+   {
+    "gw": 7,
+    "net": 67,
+    "orank": 440738,
+    "cap": 26
+   },
+   {
+    "gw": 8,
+    "net": 38,
+    "orank": 688878,
+    "cap": -2
+   },
+   {
+    "gw": 9,
+    "net": 58,
+    "orank": 664912,
+    "cap": 4
+   },
+   {
+    "gw": 10,
+    "net": 58,
+    "orank": 802919,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 30,
+    "orank": 991699,
+    "cap": 4
+   },
+   {
+    "gw": 12,
+    "net": 44,
+    "orank": 1206824,
+    "cap": 18
+   },
+   {
+    "gw": 13,
+    "net": 46,
+    "orank": 1280539,
+    "cap": 16
+   },
+   {
+    "gw": 14,
+    "net": 47,
+    "orank": 1322044,
+    "cap": 12
+   },
+   {
+    "gw": 15,
+    "net": 75,
+    "orank": 1017165,
+    "cap": 12
+   },
+   {
+    "gw": 16,
+    "net": 78,
+    "orank": 1171202,
     "cap": 26
    }
   ],
@@ -4911,6 +4813,104 @@
     "net": 92,
     "orank": 1436762,
     "cap": 26
+   }
+  ],
+  "2003955": [
+   {
+    "gw": 1,
+    "net": 42,
+    "orank": 6633922,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 114,
+    "orank": 1383722,
+    "cap": 22
+   },
+   {
+    "gw": 3,
+    "net": 52,
+    "orank": 1516623,
+    "cap": 27
+   },
+   {
+    "gw": 4,
+    "net": 75,
+    "orank": 1711492,
+    "cap": 4
+   },
+   {
+    "gw": 5,
+    "net": 61,
+    "orank": 1003072,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 90,
+    "orank": 311734,
+    "cap": 18
+   },
+   {
+    "gw": 7,
+    "net": 73,
+    "orank": 275226,
+    "cap": 12
+   },
+   {
+    "gw": 8,
+    "net": 34,
+    "orank": 560281,
+    "cap": 2
+   },
+   {
+    "gw": 9,
+    "net": 73,
+    "orank": 279389,
+    "cap": 16
+   },
+   {
+    "gw": 10,
+    "net": 53,
+    "orank": 471467,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 37,
+    "orank": 475714,
+    "cap": 4
+   },
+   {
+    "gw": 12,
+    "net": 47,
+    "orank": 578983,
+    "cap": 14
+   },
+   {
+    "gw": 13,
+    "net": 60,
+    "orank": 396984,
+    "cap": 20
+   },
+   {
+    "gw": 14,
+    "net": 48,
+    "orank": 434940,
+    "cap": 4
+   },
+   {
+    "gw": 15,
+    "net": 48,
+    "orank": 732851,
+    "cap": 6
+   },
+   {
+    "gw": 16,
+    "net": 68,
+    "orank": 1106701,
+    "cap": 4
    }
   ],
   "79306": [
@@ -5403,104 +5403,6 @@
     "cap": 16
    }
   ],
-  "2354537": [
-   {
-    "gw": 1,
-    "net": 63,
-    "orank": 1282717,
-    "cap": 4
-   },
-   {
-    "gw": 2,
-    "net": 109,
-    "orank": 404244,
-    "cap": 46
-   },
-   {
-    "gw": 3,
-    "net": 47,
-    "orank": 717233,
-    "cap": 18
-   },
-   {
-    "gw": 4,
-    "net": 70,
-    "orank": 1306162,
-    "cap": 10
-   },
-   {
-    "gw": 5,
-    "net": 51,
-    "orank": 1218344,
-    "cap": 12
-   },
-   {
-    "gw": 6,
-    "net": 68,
-    "orank": 1161332,
-    "cap": 18
-   },
-   {
-    "gw": 7,
-    "net": 54,
-    "orank": 1812913,
-    "cap": 12
-   },
-   {
-    "gw": 8,
-    "net": 62,
-    "orank": 1103732,
-    "cap": 16
-   },
-   {
-    "gw": 9,
-    "net": 50,
-    "orank": 1291707,
-    "cap": 4
-   },
-   {
-    "gw": 10,
-    "net": 42,
-    "orank": 2066590,
-    "cap": 4
-   },
-   {
-    "gw": 11,
-    "net": 37,
-    "orank": 2046669,
-    "cap": 4
-   },
-   {
-    "gw": 12,
-    "net": 56,
-    "orank": 1808671,
-    "cap": 4
-   },
-   {
-    "gw": 13,
-    "net": 36,
-    "orank": 2267513,
-    "cap": 4
-   },
-   {
-    "gw": 14,
-    "net": 36,
-    "orank": 2760607,
-    "cap": 12
-   },
-   {
-    "gw": 15,
-    "net": 55,
-    "orank": 3025108,
-    "cap": 12
-   },
-   {
-    "gw": 16,
-    "net": 60,
-    "orank": 3669500,
-    "cap": 26
-   }
-  ],
   "4688717": [
    {
     "gw": 1,
@@ -5597,6 +5499,104 @@
     "net": 63,
     "orank": 3528614,
     "cap": 2
+   }
+  ],
+  "2354537": [
+   {
+    "gw": 1,
+    "net": 63,
+    "orank": 1282717,
+    "cap": 4
+   },
+   {
+    "gw": 2,
+    "net": 109,
+    "orank": 404244,
+    "cap": 46
+   },
+   {
+    "gw": 3,
+    "net": 47,
+    "orank": 717233,
+    "cap": 18
+   },
+   {
+    "gw": 4,
+    "net": 70,
+    "orank": 1306162,
+    "cap": 10
+   },
+   {
+    "gw": 5,
+    "net": 51,
+    "orank": 1218344,
+    "cap": 12
+   },
+   {
+    "gw": 6,
+    "net": 68,
+    "orank": 1161332,
+    "cap": 18
+   },
+   {
+    "gw": 7,
+    "net": 54,
+    "orank": 1812913,
+    "cap": 12
+   },
+   {
+    "gw": 8,
+    "net": 62,
+    "orank": 1103732,
+    "cap": 16
+   },
+   {
+    "gw": 9,
+    "net": 50,
+    "orank": 1291707,
+    "cap": 4
+   },
+   {
+    "gw": 10,
+    "net": 42,
+    "orank": 2066590,
+    "cap": 4
+   },
+   {
+    "gw": 11,
+    "net": 37,
+    "orank": 2046669,
+    "cap": 4
+   },
+   {
+    "gw": 12,
+    "net": 56,
+    "orank": 1808671,
+    "cap": 4
+   },
+   {
+    "gw": 13,
+    "net": 36,
+    "orank": 2267513,
+    "cap": 4
+   },
+   {
+    "gw": 14,
+    "net": 36,
+    "orank": 2760607,
+    "cap": 12
+   },
+   {
+    "gw": 15,
+    "net": 55,
+    "orank": 3025108,
+    "cap": 12
+   },
+   {
+    "gw": 16,
+    "net": 60,
+    "orank": 3669500,
+    "cap": 26
    }
   ],
   "3330149": [
